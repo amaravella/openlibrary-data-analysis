@@ -3,4 +3,5 @@ __pycache__/
 *.gz
 *.csv
 *.png
+!subtitle-word-saver/icons/*.png
 .DS_Store

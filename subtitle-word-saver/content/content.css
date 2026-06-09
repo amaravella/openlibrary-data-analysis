@@ -1,0 +1,106 @@
+#sws-bubble {
+  position: fixed;
+  z-index: 2147483647;
+  min-width: 220px;
+  max-width: 320px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #1c1f26;
+  color: #f2f4f8;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+  cursor: default;
+  user-select: none;
+}
+
+#sws-bubble .sws-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+#sws-bubble .sws-word {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffd166;
+  word-break: break-word;
+}
+
+#sws-bubble .sws-close {
+  flex: 0 0 auto;
+  border: none;
+  background: transparent;
+  color: #9aa3b2;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 6px;
+}
+
+#sws-bubble .sws-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+#sws-bubble .sws-translation {
+  font-size: 15px;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+#sws-bubble .sws-translation.sws-loading {
+  color: #9aa3b2;
+  font-style: italic;
+}
+
+#sws-bubble .sws-alts {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #9aa3b2;
+}
+
+#sws-bubble .sws-actions {
+  display: flex;
+  gap: 8px;
+}
+
+#sws-bubble .sws-save {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #10131a;
+  background: #ffd166;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+#sws-bubble .sws-save:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+#sws-bubble .sws-save:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+#sws-bubble .sws-save.sws-saved {
+  background: #51cf66;
+}
+
+#sws-bubble .sws-status {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9aa3b2;
+}
+
+#sws-bubble .sws-status:empty {
+  display: none;
+}

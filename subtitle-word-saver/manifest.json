@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Subtitle Word Saver",
+  "version": "1.0.0",
+  "description": "Сохраняйте слова из субтитров: автоматический перевод, примеры использования, экспорт в файл и отправка в Telegram.",
+  "permissions": ["storage", "downloads"],
+  "host_permissions": [
+    "https://translate.googleapis.com/*",
+    "https://tatoeba.org/*",
+    "https://api.dictionaryapi.dev/*",
+    "https://api.telegram.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.netflix.com/*",
+        "*://*.vimeo.com/*",
+        "*://*.coursera.org/*",
+        "*://*.udemy.com/*",
+        "*://*.kinopoisk.ru/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Subtitle Word Saver — сохранённые слова",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

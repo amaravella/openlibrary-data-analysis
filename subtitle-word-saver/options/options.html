@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="options.css" />
+  <title>Subtitle Word Saver — настройки</title>
+</head>
+<body>
+  <div class="wrap">
+    <h1>⚙️ Настройки Subtitle Word Saver</h1>
+
+    <section>
+      <h2>Перевод</h2>
+      <label class="field">
+        <span>Язык перевода</span>
+        <select id="targetLang">
+          <option value="ru">Русский</option>
+          <option value="uk">Українська</option>
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="it">Italiano</option>
+          <option value="pl">Polski</option>
+          <option value="tr">Türkçe</option>
+          <option value="kk">Қазақша</option>
+          <option value="pt">Português</option>
+          <option value="ja">日本語</option>
+          <option value="zh-CN">中文</option>
+          <option value="ko">한국어</option>
+        </select>
+      </label>
+    </section>
+
+    <section>
+      <h2>Поведение</h2>
+      <label class="check">
+        <input type="checkbox" id="pauseOnHover" />
+        <span>Ставить видео на паузу при наведении на субтитры</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="autoExport" />
+        <span>Автоматически обновлять файл
+          <code>Загрузки/subtitle-word-saver/saved_words.json</code>
+          при каждом сохранении слова</span>
+      </label>
+    </section>
+
+    <section>
+      <h2>Telegram</h2>
+      <p class="hint">
+        1. Создайте бота через
+        <a href="https://t.me/BotFather" target="_blank" rel="noreferrer">@BotFather</a>
+        (команда <code>/newbot</code>) и скопируйте токен.<br />
+        2. Напишите своему боту любое сообщение (например, «привет»).<br />
+        3. Узнайте свой chat id через
+        <a href="https://t.me/userinfobot" target="_blank" rel="noreferrer">@userinfobot</a>
+        или откройте
+        <code>https://api.telegram.org/bot&lt;ТОКЕН&gt;/getUpdates</code>.
+      </p>
+      <label class="check">
+        <input type="checkbox" id="tgEnabled" />
+        <span>Отправлять каждое сохранённое слово в Telegram</span>
+      </label>
+      <label class="field">
+        <span>Токен бота</span>
+        <input type="password" id="tgToken" placeholder="123456789:AAH4f..." autocomplete="off" />
+      </label>
+      <label class="field">
+        <span>Chat ID</span>
+        <input type="text" id="tgChatId" placeholder="123456789" autocomplete="off" />
+      </label>
+      <button id="tgTest" type="button">📨 Проверить подключение</button>
+      <span id="tgStatus"></span>
+    </section>
+
+    <div class="footer-row">
+      <button id="save" class="primary" type="button">Сохранить настройки</button>
+      <span id="saveStatus"></span>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

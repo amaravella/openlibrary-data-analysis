@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Subtitle Word Saver</title>
+</head>
+<body>
+  <header>
+    <h1>📖 Мои слова <span id="count"></span></h1>
+    <button id="openSettings" title="Настройки" type="button">⚙️</button>
+  </header>
+
+  <input id="search" type="search" placeholder="Поиск по словам…" />
+
+  <main id="list"></main>
+  <div id="empty" hidden>
+    <p>Пока пусто.</p>
+    <p class="hint">Откройте видео с субтитрами (например, на YouTube),
+      кликните по слову в субтитрах и нажмите «Сохранить».</p>
+  </div>
+
+  <footer>
+    <div class="row">
+      <button id="exportJson" type="button">⬇ JSON</button>
+      <button id="exportCsv" type="button">⬇ CSV</button>
+      <button id="exportTxt" type="button">⬇ TXT</button>
+    </div>
+    <div class="row">
+      <button id="sendTelegram" type="button">📨 Отправить всё в Telegram</button>
+      <button id="clearAll" class="danger" type="button">🗑</button>
+    </div>
+    <div id="status"></div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
